@@ -1,0 +1,16 @@
+{
+  "window": 2,
+  "k": 5,
+  "alpha": 0.75,
+  "seed": 42,
+  "algo": null,
+  "dim": 50,
+  "batch": 4096,
+  "epochs": 150,
+  "lr": 0.1,
+  "train_seed": 42,
+  "vocabulary": 11905,
+  "query": "minister",
+  "other": "uk",
+  "matrix": "W"
+}

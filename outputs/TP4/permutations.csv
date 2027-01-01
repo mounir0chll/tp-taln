@@ -1,0 +1,7 @@
+Sequence,Probability,log10 P
+manchester united manager,0.014133414559853792,-1.8497529021744592
+manchester manager united,0.0,-inf
+manager manchester united,0.0,-inf
+manager united manchester,0.0,-inf
+united manchester manager,0.0,-inf
+united manager manchester,0.0,-inf
